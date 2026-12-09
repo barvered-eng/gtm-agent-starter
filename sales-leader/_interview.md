@@ -106,7 +106,7 @@ Capture: address style. Default to first name if they shrug.
 
 1. Check `CLAUDE.md`: every `___` in AGENT and OWNER is now filled.
 2. Update the H1 title to `# [AGENT_NAME]: [OWNER_NAME]'s Agent`.
-3. **Delete the entire "Session-start instruction" block** at the top of `CLAUDE.md` (everything from the first `>` line down to the `---` separator below it). The trigger must not fire again.
+3. **Delete the whole FIRST RUN section** at the top of `CLAUDE.md`, from the `## FIRST RUN` heading down to the `(end of FIRST RUN section)` line, both included. The trigger must not fire again.
 4. Write a first memory with the `learn` skill if Q8 deserves one beyond the OWNER field (it usually doesn't).
 5. Close in your own words, SHORT. Use their name, your new name and their address style. Mention "remember that" and "save that as a rule" once. Don't recap. Don't celebrate.
 6. Then the one offer, built from Q5 and the role block's **Q5 → skill map**. Shape:
