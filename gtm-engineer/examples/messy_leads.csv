@@ -1,0 +1,31 @@
+first_name,last_name,email,company,domain,job_title,country,lead_source,created_date
+Maya,Ostrander,maya.ostrander@brightloop.example,Brightloop Analytics,brightloop.example,VP Sales,Israel,webinar,2026-10-02
+Maya,Ostrander,maya.ostrander@brightloop.example,Brightloop Analytics,brightloop.example,VP Sales,Israel,webinar,2026-10-02
+MAYA,OSTRANDER,Maya.Ostrander@Brightloop.example,brightloop analytics,www.brightloop.example,"VP, Sales",ISR,trade show,2026-11-14
+Daniel,Kerrow,daniel.kerrow@cobaltreach,Cobaltreach Systems,cobaltreach.example,Head of RevOps,USA,website,2026-09-21
+priya,nandakumar,priya.nandakumar@fernwick.example,fernwick logistics,fernwick.example,sales development rep,united states,website,2026-10-11
+Tomas,Lindqvist,tomas.lindqvist@@halvorsen.example,Halvorsen Data Co,halvorsen.example,CRO,Sweden,referral,2026-08-30
+Noa,Brenner,,Lumacrest Health,lumacrest.example,Account Executive,Israel,webinar,2026-10-19
+Elif,Durmaz,elif.durmaz@mirefield.example,Mirefield Software,mirefield.example,Sr. Account Executive,Turkey,website,2026-11-02
+Elif,Durmaz,elif.durmaz@mirefield.example ,Mirefield Software Ltd,mirefield.example,Senior AE,Turkiye,webinar,2026-11-20
+Grace,Okafor,grace.okafor@oakspire.example,Oakspire Finance,oakspire.example,VP of Sales,UK,trade show,2026-09-05
+Liam,Fairbairn,liam fairbairn@pebblestack.example,Pebblestack Retail,pebblestack.example,Sales Manager,United Kingdom,website,2026-10-27
+Rina,Takeda,rina.takeda@quantavo.example,Quantavo Security,quantavo.example,head of growth,Japan,referral,2026-11-09
+Omar,Haddad,omar.haddad@ridgeplume.example.,Ridgeplume Robotics,ridgeplume.example,Director Sales Ops,UAE,trade show,2026-10-15
+Sofia,Marchetti,sofia.marchetti@tallowmere.example,Tallowmere Media,tallowmere.example,Marketing Ops Manager,Italy,webinar,2026-09-12
+Jonah,Weiss,jonah.weiss@vexbridge.example,Vexbridge Cloud,vexbridge.example,VP Sales,Israel,website,2026-11-01
+Jonah,Weiss,jonah.weiss@vexbridge.example,Vexbridge Cloud,vexbridge.example,VP Sales,Israel,website,2026-11-01
+Hannah,Moreau,hannah.moreau@wrenfold.example,Wrenfold Insurance,wrenfold.example,,France,website,2026-10-08
+Ben,Adeyemi,ben.adeyemi@zephyrline.example,Zephyrline Travel,zephyrline.example,Account Exec,Nigeria,referral,2026-09-28
+Ava,Lindgren,ava.lindgren@glimmerbank.example,Glimmerbank Payments,glimmerbank.example,Chief Revenue Officer,sweden,webinar,2026-11-17
+Yuki,Sato,yuki.sato@quantavo.example,QUANTAVO SECURITY,quantavo.example,SDR,Japan,website,2026-11-21
+Carlos,Mendez,carlos.mendez.fernwick.example,Fernwick Logistics,fernwick.example,AE,U.S.,trade show,2026-10-03
+Leah,Avraham,leah.avraham@lumacrest.example,Lumacrest Health,,VP Marketing,Israel,webinar,2026-10-19
+Ethan,Brooks,ethan.brooks@oakspire.example,Oakspire Finance,oakspire.example,Revenue Operations Manager,England,website,2026-11-11
+Ethan,Brooks,e.brooks@oakspire.example,Oakspire Finance,oakspire.example,RevOps Manager,UK,referral,2026-11-25
+Ines,Carvalho,ines.carvalho@cobaltreach.example,Cobaltreach Systems,cobaltreach.example,Sales Director,Portugal,,2026-09-17
+,,info@pebblestack.example,Pebblestack Retail,pebblestack.example,,UK,website,2026-10-30
+Max,Feldman,max.feldman@mirefield.example,mirefield software,mirefield.example,Head Of Sales,Germany,website,2026-11-04
+Zara,Quinn,zara.quinn@zephyrline.example,Zephyrline Travel,zephyrline.example,vp sales,Ireland,webinar,2026-11-13
+Dov,Shalev,dov.shalev@brightloop.example,Brightloop Analytics,brightloop.example,Sales Engineer,Israel,referral,11/18/2026
+Nadia,Rahman,nadia.rahman@vexbridge.example,Vexbridge Cloud,vexbridge.example,Business Development Rep,IL,trade show,2026-11-22
