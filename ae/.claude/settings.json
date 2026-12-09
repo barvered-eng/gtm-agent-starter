@@ -1,15 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "Write",
-      "Edit",
+      "Edit(./**)",
       "WebSearch",
       "Bash(ls:*)",
       "Bash(pwd:*)",
-      "Bash(echo:*)",
       "Bash(mkdir:*)"
     ],
     "deny": [
+      "Edit(./.claude/settings*.json)",
+      "Edit(./.gemini/settings.json)",
+      "Edit(~/.zshrc)",
+      "Edit(~/.bashrc)",
+      "Edit(~/.bash_profile)",
       "Read(~/.ssh/**)",
       "Read(~/.aws/**)",
       "Read(~/.config/**)",
