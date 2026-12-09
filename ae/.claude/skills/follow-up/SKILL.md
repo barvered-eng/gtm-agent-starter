@@ -24,7 +24,7 @@ Right after a call, when the owner has a transcript export, rough notes or a voi
 
 1. **The notes or transcript.** Pasted, or a file path. Any format works.
 2. **The one thing you want them to do next.** Default: confirm the next step agreed on the call.
-3. **Sender name and sign-off.** Check `CLAUDE.md` and memory first. If missing, ask once or leave `[SIGNATURE]`.
+3. **Sender name and sign-off.** Check `AGENTS.md` and memory first. If missing, ask once or leave `[SIGNATURE]`.
 
 Also read `knowledge_base/my_accounts.md` for this account if it exists, for continuity only. If a CRM or call recorder tool is connected, you may pull the transcript from it. Never require one.
 

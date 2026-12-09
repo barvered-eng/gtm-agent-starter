@@ -5,6 +5,8 @@ description: Walk the owner through connecting an external tool (Slack, Gmail, G
 
 # Connect a Tool
 
+**First, which AI tool is running this folder?** The steps below are written for Claude Code. In Codex, add a server with `codex mcp add <name> --url <server-url>` (HTTP servers) or `codex mcp add <name> -- <command>` (local servers), then check with `codex mcp list`. In Cursor, add it under Settings, MCP. In any other tool, look up its MCP setup docs before giving steps. The rules at the bottom (one tool at a time, tokens never in chat, reads before writes) apply everywhere.
+
 Give this agent access to a tool the owner already uses. One tool at a time. Never pre-declare anything they didn't ask for.
 
 ## Two paths
@@ -74,10 +76,10 @@ Path A. Slack is in the claude.ai directory. The token route needs a Slack app a
 1. Restart `claude` (path A needs it; path B usually doesn't, but it's the reliable check).
 2. Run `/mcp` and confirm the server is listed and connected.
 3. Do one read-only action out loud so the owner sees it work.
-4. Say the rule once: **reads happen freely; writes (send, create, update, delete) get a yes from the owner first.** When Claude Code asks permission for a tool that sends or writes, tell them to pick **allow once**, never **always allow**: that way the yes is checked by Claude Code itself, not just by these instructions. Then offer "save that as a rule" so it lands in `CLAUDE.md`.
+4. Say the rule once: **reads happen freely; writes (send, create, update, delete) get a yes from the owner first.** When Claude Code asks permission for a tool that sends or writes, tell them to pick **allow once**, never **always allow**: that way the yes is checked by Claude Code itself, not just by these instructions. Then offer "save that as a rule" so it lands in `AGENTS.md`.
 
 ## Never
 
-- Never paste a token into the chat, a file in `knowledge_base/`, or `CLAUDE.md`. Personal tokens stay in the owner's private local configuration; never embed them in the distributed starter. If a token must be entered in a terminal command, explain that shell history may retain it and prefer the vendor's supported browser sign-in or private credential setup when available.
+- Never paste a token into the chat, a file in `knowledge_base/`, or `AGENTS.md`. Personal tokens stay in the owner's private local configuration; never embed them in the distributed starter. If a token must be entered in a terminal command, explain that shell history may retain it and prefer the vendor's supported browser sign-in or private credential setup when available.
 - Never connect a tool the owner didn't ask for.
 - Never send, post, or write through a new connection until the owner has seen a read work and said yes.

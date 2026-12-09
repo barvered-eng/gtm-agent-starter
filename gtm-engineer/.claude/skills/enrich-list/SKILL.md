@@ -10,7 +10,7 @@ The owner's list with new columns filled from public sources. Every filled cell 
 ## When to use
 
 - A list of target accounts, event attendees or inbound leads that needs context before outreach or routing.
-- Works with zero tools connected: Claude Code's built-in web search and web fetch. If an enrichment tool is connected (check `knowledge_base/stack.md`), it can be used as one more source, and its cells are labelled with that tool's name as the source.
+- Works with zero tools connected: your AI tool's built-in web search and web fetch. If an enrichment tool is connected (check `knowledge_base/stack.md`), it can be used as one more source, and its cells are labelled with that tool's name as the source.
 - Not for the sample in `examples/`: those companies are fictional, so research will find nothing.
 
 ## Inputs (ask one at a time)

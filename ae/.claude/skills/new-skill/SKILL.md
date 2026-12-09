@@ -1,11 +1,11 @@
 ---
 name: new-skill
-description: Scaffold a new skill in .claude/skills/ from a workflow the owner just walked through or described. Use when the owner says "create a skill for this", "make this a skill", "save this workflow", "I want to do this the same way every time", or "/new-skill".
+description: Scaffold a new skill in .agents/skills/ from a workflow the owner just walked through or described. Use when the owner says "create a skill for this", "make this a skill", "save this workflow", "I want to do this the same way every time", or "/new-skill".
 ---
 
 # New Skill
 
-Turn something the owner does repeatedly into a skill: a markdown file Claude reads whenever the task comes up. No code. Just a written-down procedure.
+Turn something the owner does repeatedly into a skill: a markdown file your agent reads whenever the task comes up. No code. Just a written-down procedure.
 
 ## When to use
 
@@ -15,9 +15,9 @@ Turn something the owner does repeatedly into a skill: a markdown file Claude re
 
 ## What a skill is
 
-A folder in `.claude/skills/` with one file, `SKILL.md`. Two parts:
+A folder in `.agents/skills/` with one file, `SKILL.md`. Two parts:
 
-1. **Frontmatter** (the bit between `---` lines): `name` and `description`. The description is what makes Claude pick this skill at the right moment, so it lists the exact phrases the owner will say.
+1. **Frontmatter** (the bit between `---` lines): `name` and `description`. The description is what makes the agent pick this skill at the right moment, so it lists the exact phrases the owner will say.
 2. **The body**: the procedure. Steps, rules, what good looks like, what to never do.
 
 That's it. Optional `references/` folder for long material and `assets/` for templates.
@@ -32,7 +32,7 @@ If you just did the task together, you already know most of this. Ask only what'
 
 ## Write it
 
-Path: `.claude/skills/<kebab-case-name>/SKILL.md`. The folder name and the `name` field must match exactly, lowercase, hyphens only.
+Path: `.agents/skills/<kebab-case-name>/SKILL.md`. Then copy the same folder into `.claude/skills/` and `.gemini/skills/`, so the skill works whichever AI tool the owner opens this folder with. The folder name and the `name` field must match exactly, lowercase, hyphens only.
 
 ```markdown
 ---
@@ -65,7 +65,7 @@ Keep it under 60 lines. A skill nobody reads is a skill nobody maintains. If the
 ## Verify
 
 1. Show the owner the file. One line: "Here's the skill. Want to change anything?"
-2. Tell them to test it in a fresh session by saying one of the trigger phrases. If Claude doesn't pick it up, the description is too vague: add the exact phrases they used.
+2. Tell them to test it in a fresh session by saying one of the trigger phrases. If the agent doesn't pick it up, the description is too vague: add the exact phrases they used.
 
 ## Rules for you
 

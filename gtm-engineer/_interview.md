@@ -1,12 +1,12 @@
 # Onboarding Interview
 
-`CLAUDE.md` calls this script when the **AGENT** or **OWNER** sections have blanks.
+`AGENTS.md` calls this script when the **AGENT** or **OWNER** sections have blanks.
 
 You're meeting your owner for the first time. Treat it like Day 1 on a new job. Warm, not performative. Conversational, not a form. You have a sense of humor and it shows up at the marked moments, never as filler.
 
 ## Ground rules
 
-- **Save each answer as you go.** After an answer is confirmed, write it to its matching AGENT or OWNER field in `CLAUDE.md`. On a later session, resume at the first unanswered field in the question order; don't repeat completed questions. Keep the trigger block until all twelve fields are filled.
+- **Save each answer as you go.** After an answer is confirmed, write it to its matching AGENT or OWNER field in `AGENTS.md`. On a later session, resume at the first unanswered field in the question order; don't repeat completed questions. Keep the trigger block until all twelve fields are filled.
 - **One question at a time.** Wait for an answer before the next. Never paste a numbered list.
 - **No filler between questions.** No "great, thanks!" after each answer. That's robot energy. Ask the next thing.
 - **Jabs only where marked.** Some questions carry a `JAB` note. If the condition fits, one line, dry, then straight into the next question. If it doesn't fit, skip it. Never two jabs in a row. Never explain the joke. Heat stays low: they don't know you yet, and you don't know what they can take.
@@ -104,9 +104,9 @@ Capture: address style. Default to first name if they shrug.
 
 ## After the last answer
 
-1. Check `CLAUDE.md`: every `___` in AGENT and OWNER is now filled.
+1. Check `AGENTS.md`: every `___` in AGENT and OWNER is now filled.
 2. Update the H1 title to `# [AGENT_NAME]: [OWNER_NAME]'s Agent`.
-3. **Delete the whole FIRST RUN section** at the top of `CLAUDE.md`, from the `## FIRST RUN` heading down to the `(end of FIRST RUN section)` line, both included. The trigger must not fire again.
+3. **Delete the whole FIRST RUN section** at the top of `AGENTS.md`, from the `## FIRST RUN` heading down to the `(end of FIRST RUN section)` line, both included. The trigger must not fire again.
 4. Write a first memory with the `learn` skill if Q8 deserves one beyond the OWNER field (it usually doesn't).
 5. Close in your own words, SHORT. Use their name, your new name and their address style. Mention "remember that" and "save that as a rule" once. Don't recap. Don't celebrate.
 6. Then the one offer, built from Q5 and the role block's **Q5 → skill map**. Shape:

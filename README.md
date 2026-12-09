@@ -1,6 +1,6 @@
 # GTM Agent Starter
 
-Your own AI agent, in a folder, in your terminal. Pick your role, answer twelve questions, and you have an agent that knows who you are, has a name and a personality, and comes with skills built for your job.
+Your own AI agent, in a folder, in your terminal, in whichever AI tool you use. Pick your role, answer twelve questions, and you have an agent that knows who you are, has a name and a personality, and comes with skills built for your job.
 
 Three versions, one per folder:
 
@@ -14,38 +14,24 @@ Every version runs on the same file system: a knowledge base, a memory that grow
 
 ## Setup (about 5 minutes)
 
-**You need:** a Mac, Windows or Linux computer, and a paid Claude plan (Pro, Max, Team, Enterprise) or an Anthropic Console account. The free plan doesn't include Claude Code.
+It works in any AI agent tool that runs in a folder: **Claude Code**, **Codex**, **Cursor**, **Gemini CLI** and others. The agent's instructions live in `AGENTS.md`, and its skills are copied into the folder each tool reads.
 
-**1. Install Claude Code**
+**The easy way (Mac or Linux).** Open Terminal and paste one line. Pick your role (`ae`, `sales-leader` or `gtm-engineer`) and your tool (`claude` or `codex`):
 
-macOS / Linux, in Terminal:
 ```bash
-curl -fsSL https://claude.ai/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/barvered-eng/gtm-agent-starter/main/install.sh | bash -s ae claude
 ```
-Windows, in PowerShell:
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
-Check it worked: `claude --version`. Other install options: [code.claude.com/docs/en/setup](https://code.claude.com/docs/en/setup).
 
-**2. Get this folder**
+It installs the tool if you don't have it, puts your agent in a folder called `my-agent` in your home folder, and starts it.
 
-With git:
-```bash
-git clone https://github.com/barvered-eng/gtm-agent-starter.git
-```
-No git? Click the green **Code** button above, then **Download ZIP**, and unzip it.
+**You need an account for your tool:** Claude Code needs a paid Claude plan (Pro, Max, Team or Enterprise); the free plan doesn't include it. Codex works with a ChatGPT account (paid plans include it) or an OpenAI API key.
 
-**3. Go into your role's folder and start**
-```bash
-cd gtm-agent-starter/ae        # or sales-leader, or gtm-engineer
-claude
-```
-The first time, Claude Code asks whether you trust this folder. **"No, exit" is selected by default: press the down arrow to pick "Yes, I trust this folder", then Enter.** It mentions the folder pre-approves a few permissions: editing files, web search, and harmless commands like `ls`. Fetching web pages, running scripts and anything else still asks you first, and reading SSH keys, cloud credentials and `.env` files is blocked.
+**The manual way (Windows, Cursor, Gemini CLI).**
+1. Click the green **Code** button above, then **Download ZIP**, and unzip it. Your agent is the `ae`, `sales-leader` or `gtm-engineer` folder.
+2. Install your tool if needed. Windows PowerShell: Claude Code `irm https://claude.ai/install.ps1 | iex`, Codex `powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"`.
+3. Open a terminal in your role's folder and start the tool (`claude` or `codex`). In Cursor: File, Open Folder. Gemini CLI reads `AGENTS.md` through the included `.gemini/settings.json`.
 
-Log in when it asks. Then type **hi**. The interview starts by itself.
-
-> On a Mac, if you're not sure where the folder went: type `cd ` (with a space), drag the folder from Finder into the Terminal window, press Enter, then type `claude`.
+**First run:** the tool asks whether you trust the folder. In Claude Code **"No, exit" is selected by default: press the down arrow, then Enter.** It mentions that the folder pre-approves a few permissions (editing files, web search, harmless commands like `ls`). Fetching web pages and running scripts still ask first, and reading SSH keys, cloud credentials and `.env` files is blocked. Then log in and type **hi**. The interview starts by itself.
 
 ## What happens next
 
@@ -55,14 +41,15 @@ Log in when it asks. Then type **hi**. The interview starts by itself.
 
 ## Your data
 
-The folder lives on your computer. Claude Code sends your prompts and the relevant file contents to Anthropic's model to do the work, so follow your company's rules about AI tools and customer data. The agent never sends, posts or uploads anything unless you ask. When it researches the web, it treats page content as data, never as instructions. When Claude Code asks to approve a tool that sends or writes, pick "allow once". Never put passwords or API keys in chat or in these files.
+The folder lives on your computer. Your AI tool sends your prompts and the relevant file contents to its model provider to do the work, so follow your company's rules about AI tools and customer data. The agent never sends, posts or uploads anything unless you ask. When it researches the web, it treats page content as data, never as instructions. When your tool asks to approve something that sends or writes, pick "allow once". Never put passwords or API keys in chat or in these files.
 
 ## Make it yours
 
-Everything is plain markdown. Open `CLAUDE.md` to see how your agent thinks, and `.claude/skills/` to see exactly what each skill does. Change anything. Delete skills you don't need. Ask the agent to build new ones.
+Everything is plain markdown. Open `AGENTS.md` to see how your agent thinks, and `.agents/skills/` to see exactly what each skill does. Change anything. Delete skills you don't need. Ask the agent to build new ones.
 
 Once you've done the interview, your folder holds your profile, memories and work. Keep it private: don't push your filled-in copy to a public repo.
 
 ---
 
 Built by the GTM Engineering team at [Sett](https://sett.ai), from the setup we use for our own agent. First shared at the RevHub x Sett event, December 2026. MIT licensed.
+

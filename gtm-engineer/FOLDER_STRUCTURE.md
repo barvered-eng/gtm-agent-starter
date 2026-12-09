@@ -4,8 +4,9 @@ This is the file system your agent works in. It's the same layout the GTM Engine
 
 ```
 ./
-├── CLAUDE.md               who your agent is, who you are, how it works. Loaded every session.
-├── _interview.md           the first-run interview. Leave it; it only fires when CLAUDE.md has blanks.
+├── AGENTS.md               who your agent is, who you are, how it works. Read every session by any AI tool.
+├── CLAUDE.md               one line pointing Claude Code at AGENTS.md
+├── _interview.md           the first-run interview. Leave it; it only fires when AGENTS.md has blanks.
 ├── START_HERE.md           what to do after the interview
 ├── TROUBLESHOOTING.md      when something breaks
 ├── FOLDER_STRUCTURE.md     this file
@@ -29,12 +30,12 @@ This is the file system your agent works in. It's the same layout the GTM Engine
 ├── _archive/               finished work. Moved here only when you say it's done. Nothing is deleted.
 ├── examples/               FICTIONAL sample inputs to try the skills on
 │
-└── .claude/
-    ├── settings.json       default permissions: what runs without asking, what is blocked
-    ├── rules/              standing rules, loaded every session
-    │   ├── validation.md   no fabrication, cite sources, show the math
-    │   └── my_rules.md     YOUR rules ("save that as a rule" lands here)
-    └── skills/             one folder per skill, each a SKILL.md you can read and edit
+├── rules/
+│   ├── validation.md       no fabrication, cite sources, show the math
+│   └── my_rules.md         YOUR rules ("save that as a rule" lands here)
+├── .agents/skills/         one folder per skill, each a SKILL.md you can read and edit (Codex, Cursor)
+├── .claude/                Claude Code: the same skills, plus safe default permissions
+└── .gemini/                Gemini CLI: the same skills, plus a setting that points it at AGENTS.md
 ```
 
 ## The three ways it gets smarter
@@ -42,8 +43,8 @@ This is the file system your agent works in. It's the same layout the GTM Engine
 | You say | Where it goes | Loaded |
 |---|---|---|
 | "Remember that ..." | `memories/learnings/<name>.md` + one line in `memories/MEMORY.md` | index every session, file when relevant |
-| "Save that as a rule" | `.claude/rules/my_rules.md` | every session |
-| "Create a skill for this" | `.claude/skills/<name>/SKILL.md` | when the task comes up |
+| "Save that as a rule" | `rules/my_rules.md` | every session |
+| "Create a skill for this" | `.agents/skills/<name>/SKILL.md` (copied to `.claude/` and `.gemini/`) | when the task comes up |
 
 ## House rules for files
 

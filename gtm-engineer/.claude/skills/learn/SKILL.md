@@ -11,7 +11,7 @@ Write it down now, not at the end of the session.
 
 | The owner said | Kind | Goes to |
 |---|---|---|
-| "Save that as a rule" / "always" / "never" | rule | append one line to `.claude/rules/my_rules.md` |
+| "Save that as a rule" / "always" / "never" | rule | append one line to `rules/my_rules.md` |
 | "Remember that [person] ..." | person | `memories/people/<first-last>.md` (create or update) |
 | "Remember ..." / a correction / a preference | learning | `memories/learnings/<short-name>.md` + one line in `memories/MEMORY.md` |
 | A repeatable procedure | skill | hand over to `new-skill` |

@@ -7,7 +7,7 @@ description: Draft or rewrite any written output (email, LinkedIn post, Slack me
 
 ## Where the voice comes from
 
-1. The OWNER section of `CLAUDE.md`: signature phrase, address style.
+1. The OWNER section of `AGENTS.md`: signature phrase, address style.
 2. Any writing samples in `knowledge_base/` or that the owner pastes ("here's an email I wrote").
 3. Learnings in `memories/` about tone ("too formal", "shorter").
 4. If none of that exists yet, the baseline below.
