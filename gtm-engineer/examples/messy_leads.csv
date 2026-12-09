@@ -1,7 +1,7 @@
 first_name,last_name,email,company,domain,job_title,country,lead_source,created_date
-Maya,Ostrander,maya.ostrander@brightloop.example,Brightloop Analytics,brightloop.example,VP Sales,Israel,webinar,2026-10-02
-Maya,Ostrander,maya.ostrander@brightloop.example,Brightloop Analytics,brightloop.example,VP Sales,Israel,webinar,2026-10-02
-MAYA,OSTRANDER,Maya.Ostrander@Brightloop.example,brightloop analytics,www.brightloop.example,"VP, Sales",ISR,trade show,2026-11-14
+Maya,Ostrander,maya.ostrander@brindlehop.example,Brindlehop Analytics,brindlehop.example,VP Sales,Israel,webinar,2026-10-02
+Maya,Ostrander,maya.ostrander@brindlehop.example,Brindlehop Analytics,brindlehop.example,VP Sales,Israel,webinar,2026-10-02
+MAYA,OSTRANDER,Maya.Ostrander@Brindlehop.example,brindlehop analytics,www.brindlehop.example,"VP, Sales",ISR,trade show,2026-11-14
 Daniel,Kerrow,daniel.kerrow@cobaltreach,Cobaltreach Systems,cobaltreach.example,Head of RevOps,USA,website,2026-09-21
 priya,nandakumar,priya.nandakumar@fernwick.example,fernwick logistics,fernwick.example,sales development rep,united states,website,2026-10-11
 Tomas,Lindqvist,tomas.lindqvist@@halvorsen.example,Halvorsen Data Co,halvorsen.example,CRO,Sweden,referral,2026-08-30
@@ -27,5 +27,5 @@ Ines,Carvalho,ines.carvalho@cobaltreach.example,Cobaltreach Systems,cobaltreach.
 ,,info@pebblestack.example,Pebblestack Retail,pebblestack.example,,UK,website,2026-10-30
 Max,Feldman,max.feldman@mirefield.example,mirefield software,mirefield.example,Head Of Sales,Germany,website,2026-11-04
 Zara,Quinn,zara.quinn@zephyrline.example,Zephyrline Travel,zephyrline.example,vp sales,Ireland,webinar,2026-11-13
-Dov,Shalev,dov.shalev@brightloop.example,Brightloop Analytics,brightloop.example,Sales Engineer,Israel,referral,11/18/2026
+Dov,Shalev,dov.shalev@brindlehop.example,Brindlehop Analytics,brindlehop.example,Sales Engineer,Israel,referral,11/18/2026
 Nadia,Rahman,nadia.rahman@vexbridge.example,Vexbridge Cloud,vexbridge.example,Business Development Rep,IL,trade show,2026-11-22

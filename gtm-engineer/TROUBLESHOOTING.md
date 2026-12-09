@@ -54,4 +54,3 @@ If relevant, does `/mcp` show the expected server?
 ## For the agent
 
 Read the reported error before proposing a fix. Preserve the owner's files and configuration. Don't reset their profile, delete credentials, or reinstall everything as a first response. Identify the smallest relevant check, explain the result, and retry only when something has changed. Never ask for secrets in chat.
-

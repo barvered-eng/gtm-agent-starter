@@ -30,7 +30,7 @@ This is the file system your agent works in. It's the same layout the GTM Engine
 ├── examples/               FICTIONAL sample inputs to try the skills on
 │
 └── .claude/
-    ├── settings.json       safe default permissions
+    ├── settings.json       default permissions: what runs without asking, what is blocked
     ├── rules/              standing rules, loaded every session
     │   ├── validation.md   no fabrication, cite sources, show the math
     │   └── my_rules.md     YOUR rules ("save that as a rule" lands here)

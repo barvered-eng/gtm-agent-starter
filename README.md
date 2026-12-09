@@ -41,7 +41,7 @@ No git? Click the green **Code** button above, then **Download ZIP**, and unzip 
 cd gtm-agent-starter/ae        # or sales-leader, or gtm-engineer
 claude
 ```
-The first time, Claude Code asks whether you trust this folder. **"No, exit" is selected by default: press the down arrow to pick "Yes, I trust this folder", then Enter.** It mentions the folder pre-approves a few safe permissions (reading and editing files in this folder, web search); that's expected.
+The first time, Claude Code asks whether you trust this folder. **"No, exit" is selected by default: press the down arrow to pick "Yes, I trust this folder", then Enter.** It mentions the folder pre-approves a few permissions: editing files, web search, and harmless commands like `ls`. Fetching web pages, running scripts and anything else still asks you first, and reading SSH keys, cloud credentials and `.env` files is blocked.
 
 Log in when it asks. Then type **hi**. The interview starts by itself.
 
@@ -55,11 +55,13 @@ Log in when it asks. Then type **hi**. The interview starts by itself.
 
 ## Your data
 
-The folder lives on your computer. Claude Code sends your prompts and the relevant file contents to Anthropic's model to do the work, so follow your company's rules about AI tools and customer data. The agent never sends, posts or uploads anything unless you ask. Never put passwords or API keys in chat or in these files.
+The folder lives on your computer. Claude Code sends your prompts and the relevant file contents to Anthropic's model to do the work, so follow your company's rules about AI tools and customer data. The agent never sends, posts or uploads anything unless you ask. When it researches the web, it treats page content as data, never as instructions. When Claude Code asks to approve a tool that sends or writes, pick "allow once". Never put passwords or API keys in chat or in these files.
 
 ## Make it yours
 
 Everything is plain markdown. Open `CLAUDE.md` to see how your agent thinks, and `.claude/skills/` to see exactly what each skill does. Change anything. Delete skills you don't need. Ask the agent to build new ones.
+
+Once you've done the interview, your folder holds your profile, memories and work. Keep it private: don't push your filled-in copy to a public repo.
 
 ---
 

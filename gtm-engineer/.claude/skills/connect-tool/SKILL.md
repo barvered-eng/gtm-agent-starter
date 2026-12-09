@@ -74,7 +74,7 @@ Path A. Slack is in the claude.ai directory. The token route needs a Slack app a
 1. Restart `claude` (path A needs it; path B usually doesn't, but it's the reliable check).
 2. Run `/mcp` and confirm the server is listed and connected.
 3. Do one read-only action out loud so the owner sees it work.
-4. Say the rule once: **reads happen freely; writes (send, create, update, delete) get a yes from the owner first.** Then offer "save that as a rule" so it lands in `CLAUDE.md`.
+4. Say the rule once: **reads happen freely; writes (send, create, update, delete) get a yes from the owner first.** When Claude Code asks permission for a tool that sends or writes, tell them to pick **allow once**, never **always allow**: that way the yes is checked by Claude Code itself, not just by these instructions. Then offer "save that as a rule" so it lands in `CLAUDE.md`.
 
 ## Never
 

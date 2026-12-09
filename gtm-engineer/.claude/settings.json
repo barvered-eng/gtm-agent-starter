@@ -1,16 +1,24 @@
 {
   "permissions": {
     "allow": [
-      "Read",
       "Write",
       "Edit",
       "WebSearch",
-      "WebFetch",
       "Bash(ls:*)",
-      "Bash(cat:*)",
       "Bash(pwd:*)",
       "Bash(echo:*)",
       "Bash(mkdir:*)"
+    ],
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.config/**)",
+      "Read(~/.gnupg/**)",
+      "Read(**/.env)",
+      "Read(**/*.pem)",
+      "Read(**/*credentials*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
     ]
   }
 }
