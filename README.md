@@ -41,6 +41,8 @@ No git? Click the green **Code** button above, then **Download ZIP**, and unzip 
 cd gtm-agent-starter/ae        # or sales-leader, or gtm-engineer
 claude
 ```
+The first time, Claude Code asks whether you trust this folder. **"No, exit" is selected by default: press the down arrow to pick "Yes, I trust this folder", then Enter.** It mentions the folder pre-approves a few safe permissions (reading and editing files in this folder, web search); that's expected.
+
 Log in when it asks. Then type **hi**. The interview starts by itself.
 
 > On a Mac, if you're not sure where the folder went: type `cd ` (with a space), drag the folder from Finder into the Terminal window, press Enter, then type `claude`.
